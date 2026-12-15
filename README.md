@@ -1,1 +1,1 @@
-Zadanie w parach PWI
+Zadanie w parach PWI.
